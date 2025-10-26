@@ -14,7 +14,7 @@ An orderbook is a list of buy and sell orders for a financial instrument, organi
 ## How to Run
 
 ```bash
-python orderbook.py
+python main.py
 ```
 
 ## Requirements
